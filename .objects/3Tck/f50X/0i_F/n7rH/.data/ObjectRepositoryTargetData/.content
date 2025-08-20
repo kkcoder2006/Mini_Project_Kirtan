@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gAosr8obCkKvZ_rNJn_Y7g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="goodreads.com/search" CVScreenId="02a130a1-95fe-4c41-bc52-0217be598f2d" CvTextArea="565, 406, 58, 17" CvTextArgument="Quotes" CvType="Text" DesignTimeRectangle="554, 398, 81, 35" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Quotes' href='/search?q=Motivational&amp;amp;search%5Bsource%5D=goodreads&amp;amp;search_type=quotes&amp;amp;tab=quotes' tag='A' /&gt;" Guid="ef10691f-43e1-4813-ae93-b5a8ef7f7746" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Search results for &amp;quot;Motivational&amp;quot; (showing 1-20 of 189011 books) | Goodreads' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="369, 284, 782, 99" ElementType="Container" FuzzySelectorArgument="&lt;webctrl type='' tag='FORM' class='stacked greyBox searchBox searchBox--large' aaname='                 ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='all  title  author' /&gt;" Guid="f4485b73-bf8d-429d-b18e-04bfb15bd4ec" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5fe8bc993d5a5dc1c764412c6dcc1dee.png" xmlns="">0Qe8sxwArK0OTzE9J76qeXg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

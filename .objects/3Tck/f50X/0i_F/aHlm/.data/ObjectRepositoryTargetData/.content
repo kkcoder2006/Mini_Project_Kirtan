@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Lkn7qAdVWEG29_Rev6IFyw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="goodreads.com/search" CVScreenId="9d723b1f-138d-4349-98c6-c7423d1b1696" CvType="AnyWordGroup" DesignTimeRectangle="449, 597, 465, 21" ElementType="Text" Guid="582fbb59-60e5-46e0-8ea3-47d727ae8ab1" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Search results for &amp;quot;Motivational&amp;quot; (showing 1-20 of 67420 quotes) | Goodreads' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="9d723b1f-138d-4349-98c6-c7423d1b1696" CvTextArea="450, 627, 168, 21" CvTextArgument="Love them anyway." CvType="Text" DesignTimeRectangle="449, 627, 169, 21" ElementType="Text" Guid="5a3ca842-6016-442c-95d3-16bcc46f9ff4" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2f2affb87a544a607e1d54be24317ab7.png" xmlns="">0fuzSw4LMekKgU1S25QvZTA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

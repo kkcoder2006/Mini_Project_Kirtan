@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vxHuzJqJfEaeBZ54RNPfRg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="goodreads.com" CVScreenId="9a083a2c-c87d-4eed-b3e2-60cbb78cd51e" CvElementArea="929, 166, 484, 43" CvType="InputBox" DesignTimeRectangle="930, 167, 484, 40" ElementType="InputBox" FullSelectorArgument="&lt;webctrl tag='INPUT' /&gt;" Guid="5612ea84-c786-478c-897a-83a385104917" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Recent updates | Goodreads' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="9a083a2c-c87d-4eed-b3e2-60cbb78cd51e" CvElementArea="929, 166, 484, 43" CvType="InputBox" DesignTimeRectangle="1387, 175, 23, 24" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' type='submit' /&gt;" Guid="474c6dd2-4538-4ab0-91c4-9a86f56b77fd" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="99bc7c6b5b6883c5e54aa4425604eeb4.png" xmlns="">0Yb2TIKKLCUm5LpKGyvHsWQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

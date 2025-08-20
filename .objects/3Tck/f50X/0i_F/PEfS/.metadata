@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Quote Of The Day",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "PEfSyvSKQ0-4Qxlf3H641A",
+  "Reference": "7BXyuF-1rkunP_25AIWjjA/PEfSyvSKQ0-4Qxlf3H641A",
+  "ParentRef": "7BXyuF-1rkunP_25AIWjjA/0i_FjGDQy0aYnxdV9dFFpg",
+  "Created": "2025-08-12T17:10:24.1757852Z",
+  "Updated": "2025-08-12T17:10:24.1757852Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_J8szgDlrEKF5JkLe_JKVQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="brainyquote.com" CVScreenId="b61637c4-fd78-466a-9031-c11444d3362c" CvTextArea="565, 179, 185, 26" CvTextArgument="Quote Of The Day" CvType="Text" DesignTimeRectangle="556, 157, 205, 70" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Quote Of The Day' parentid='bq-tn-id' tag='A' /&gt;" Guid="b7f75aa2-a4c7-4cde-bb27-e5bb7120164b" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Inspirational Quotes at BrainyQuote' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b61637c4-fd78-466a-9031-c11444d3362c" CvTextArea="565, 179, 185, 26" CvTextArgument="Quote Of The Day" CvType="Text" DesignTimeRectangle="564, 178, 186, 27" ElementType="Text" Guid="0fc002c5-03f3-47ff-8579-f9274ef4f6f6" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="aff1fff902318ef969acd062562ea7a8.png" xmlns="">0Ct-q-Dbulke8QokTVzKeiQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

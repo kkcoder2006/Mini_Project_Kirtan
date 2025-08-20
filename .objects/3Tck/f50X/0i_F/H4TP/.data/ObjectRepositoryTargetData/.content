@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="EIRY-tIGcEedsFBGySr9Ew" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="brainyquote.com" CVScreenId="3016cb64-1a99-4548-9f89-33b54cddd07a" CvTextArea="560, 594, 95, 17" CvTextArgument="Motivational" CvType="Text" DesignTimeRectangle="561, 592, 94, 20" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='allTopics' tag='A' /&gt;" Guid="5475be37-1eed-42e2-98ff-989e218cf230" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Inspirational Quotes at BrainyQuote' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="3016cb64-1a99-4548-9f89-33b54cddd07a" CvTextArea="560, 557, 132, 22" CvTextArgument="Popular Topics" CvType="Text" DesignTimeRectangle="561, 554, 246, 30" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H2' type='' class='' aaname='Popular Topics' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Popular Topics' /&gt;" Guid="490fab88-f325-445d-9ad6-82d519eb5f58" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="78eaf3ac95ded387b211dabc51ece265.png" xmlns="">0zJGtQ915pkeeAIdoKkCDqw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

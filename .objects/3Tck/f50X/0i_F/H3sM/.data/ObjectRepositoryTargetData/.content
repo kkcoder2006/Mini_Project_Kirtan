@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="cmU6-0Ca2U66nCqvHmJyyQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="brainyquote.com" CVScreenId="8db4d789-3f15-4660-8dcd-68d596dcd178" CvTextArea="730, 286, 80, 21" CvTextArgument="search" CvType="Text" DesignTimeRectangle="14, 171, 1891, 300" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='TD' /&gt;" Guid="dc0a4914-08d7-424f-90ee-643ce52e5894" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Inspirational Quotes at BrainyQuote' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="61fbb991e67c1cfd5aee8c8718e23298.png" xmlns="">0K2r3mbx5nkuBCWsv-aWg8Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScroll</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

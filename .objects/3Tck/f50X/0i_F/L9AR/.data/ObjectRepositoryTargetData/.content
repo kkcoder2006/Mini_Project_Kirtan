@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="btg6QQhOgU2A6F2XNKg7mw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="brainyquote.com" DesignTimeRectangle="147, 597, 372, 196" ElementType="Icon" FullSelectorArgument="&lt;webctrl id='qimage_149049' tag='IMG' /&gt;" Guid="1c572482-4a57-4873-8a17-ac3e7672655b" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Inspirational Quotes at BrainyQuote' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e3c5a9f4805d1ed379473e82fcdff8b0.png" xmlns="">0ow6wZyD71ESoxqGlEgK54Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

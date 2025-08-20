@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="fc0LGHYBwEG4-JdZchdSqw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com/search" CVScreenId="da9b91c5-e99e-4b74-acc1-3b6b452ae2f3" CvTextArea="264, 361, 472, 23" CvTextArgument="Goodreads Meet your next favorite book" CvType="Text" DesignTimeRectangle="266, 352, 469, 39" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='H3' /&gt;" Guid="23b54f7c-124e-4f32-be08-206c6a7dfa81" ScopeSelectorArgument="&lt;html app='msedge.exe' title='goodreads.com - Google Search' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="da9b91c5-e99e-4b74-acc1-3b6b452ae2f3" CvTextArea="314, 332, 186, 18" CvTextArgument="https://www.goodreads.com" CvType="Text" DesignTimeRectangle="315, 330, 185, 22" FuzzySelectorArgument="&lt;webctrl tag='CITE' type='' class='tjvcx GvPZzd cHaqb' aaname='https://www.goodreads.com' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='https://www.goodreads.com' /&gt;" Guid="7efd902b-2f10-43f9-85db-1e146c6f1462" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="36914999c0e31524fa020b6662c791de.png" xmlns="">05Ch0EFVJgUm0JtCqahYX9g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

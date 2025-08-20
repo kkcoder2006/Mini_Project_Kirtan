@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="SATHp98vhkuyjPSdX8bTxA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="brainyquote.com/quote_of_the_day" CVScreenId="db7badee-7ee5-4db1-8ea2-5e7c50f37a04" CvElementArea="1406, 929, 34, 41" CvType="ArrowButton" DesignTimeRectangle="486, 932, 948, 33" FuzzySelectorArgument="&lt;webctrl tag='DIV' type='' class='' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="cc57754f-77c8-4d6e-b043-3ac52c78793e" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Quote of the Day - BrainyQuote' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="db7badee-7ee5-4db1-8ea2-5e7c50f37a04" CvTextArea="484, 975, 188, 16" CvTextArgument="Robert Louis Stevenson" CvType="Text" DesignTimeRectangle="461, 972, 998, 36" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Robert Louis Stevenson' tag='A' type='' class='bq-aut qa_101230 oncl_a' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Robert Louis Stevenson' /&gt;" Guid="2510861f-bb3c-41fd-877f-928a1422c6e7" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c45c8568bab757503dfb6c11b28b7b0b.png" xmlns="">0JGkr__a50EiWWl4Mqa82Ig</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6Y2me87vOEGfwTk3TVly8Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="bing.com/search" CVScreenId="db42c14e-acad-433f-80b0-9bfb21705848" CvTextArea="237, 517, 472, 33" CvTextArgument="Inspirational Quotes at BrainyQuote" CvType="Text" DesignTimeRectangle="239, 513, 471, 37" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Inspirational Quotes at BrainyQuote' tag='A' /&gt;" Guid="669f7626-23c1-414b-8052-528228f3b008" ScopeSelectorArgument="&lt;html app='msedge.exe' title='brainyquote.com - Search' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="db42c14e-acad-433f-80b0-9bfb21705848" CvTextArea="299, 481, 232, 21" CvTextArgument="https://www.brainyquote.com" CvType="Text" DesignTimeRectangle="301, 479, 230, 21" FuzzySelectorArgument="&lt;webctrl tag='CITE' type='' class='' aaname='https://www.brainyquote.com' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='https://www.brainyquote.com' /&gt;" Guid="6338942d-0777-44ac-8ccd-1b8ed20bbf40" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0d4c366fa64e7378b6cfc796f2385da5.png" xmlns="">0vJkJ6_mBxke537dfZGmJWw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

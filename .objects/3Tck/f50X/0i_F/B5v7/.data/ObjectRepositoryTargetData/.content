@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="61zsG72OZU2MXgDYwxgNkg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="brainyquote.com" CVScreenId="9c62ec2e-bc13-4fb2-81fa-84d64b718253" CvElementArea="708, 268, 503, 58" CvType="InputBox" DesignTimeRectangle="710, 269, 500, 54" ElementType="InputBox" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl id='hmSearch' tableRow='1' tag='INPUT' /&gt;" Guid="ab2b60a6-73a2-4117-a292-4028349c2ce4" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Inspirational Quotes at BrainyQuote' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="9c62ec2e-bc13-4fb2-81fa-84d64b718253" CvElementArea="708, 268, 503, 58" CvType="InputBox" DesignTimeRectangle="1123, 281, 70, 32" ElementType="Icon" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='IMG' /&gt;" Guid="f7a19365-30a9-4e95-ab62-3d9e6b4304ca" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d72b05e4f8312282fdfa8f998daebb31.png" xmlns="">0MhSz0cjQJkCBm9VQEwtzrg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
